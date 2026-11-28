@@ -25,21 +25,22 @@
 
 ## Run it locally
 ```
+cd app_source
 npm install
 npm run dev
 ```
 
 ## Tech
-React + TypeScript, Vite, Tailwind CSS. The business logic (`src/lib/logic.ts`) has unit tests (`logic.test.ts`).
+React + TypeScript, Vite, Tailwind CSS. The business logic (`app_source/src/lib/logic.ts`) has unit tests (`logic.test.ts`).
 
 ## Project layout
 | Path | What it is |
 |---|---|
-| `src/pages/` | Screens (Dashboard, Search, Requests, Exchange, Stock, Map, Impact, Invoices, Insights, Members, Settings, Lock) |
-| `src/components/` | Reusable UI, request modal, guided tour |
-| `src/lib/logic.ts` | Matching, expiry and transfer rules |
-| `src/data/seed.ts` | Fictional demo pharmacies and stock |
-| `src/i18n.ts` | English / Urdu text |
+| `app_source/src/pages/` | Screens (Dashboard, Search, Requests, Exchange, Stock, Map, Impact, Invoices, Insights, Members, Settings, Lock) |
+| `app_source/src/components/` | Reusable UI, request modal, guided tour |
+| `app_source/src/lib/logic.ts` | Matching, expiry and transfer rules |
+| `app_source/src/data/seed.ts` | Fictional demo pharmacies and stock |
+| `app_source/src/i18n.ts` | English / Urdu text |
 
 ## Roadmap
 - [x] Clickable prototype with full request flow and bilingual UI
