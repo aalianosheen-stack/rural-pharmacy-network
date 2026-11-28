@@ -1,0 +1,37 @@
+@font-face { font-family: 'Plus Jakarta Sans'; font-weight: 400; font-display: swap; src: url('../node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-weight: 500 600; font-display: swap; src: url('../node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-weight: 700 800; font-display: swap; src: url('../node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Nastaliq Urdu'; font-weight: 400 700; font-display: swap; src: url('../node_modules/@fontsource/noto-nastaliq-urdu/files/noto-nastaliq-urdu-arabic-400-normal.woff2') format('woff2'); }
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { -webkit-tap-highlight-color: transparent; }
+html.big { font-size: 112.5%; }
+html.big body { font-size: 18px; }
+/* soft paper grain on the cream ground */
+body { background-image: radial-gradient(rgba(15,81,50,.045) 1px, transparent 1px); background-size: 18px 18px; }
+.dark body { background-image: radial-gradient(rgba(255,246,229,.035) 1px, transparent 1px); }
+@keyframes ride { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes glow { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: .9; transform: scale(1.06); } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes confetti { 0% { transform: translate3d(0,-10vh,0) rotate(0); opacity: 1; } 100% { transform: translate3d(var(--dx),105vh,0) rotate(720deg); opacity: .9; } }
+@keyframes pulse-ring { 0% { r: 20; opacity: .7; } 100% { r: 46; opacity: 0; } }
+.animate-glow { animation: glow 5s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+.animate-float { animation: float 4s ease-in-out infinite; }
+.pulse-ring { animation: pulse-ring 2.2s ease-out infinite; }
+body { font-feature-settings: 'tnum' 0; }
+.font-urdu { line-height: 1.9; }
+.font-urdu h1, .font-urdu h2 { line-height: 1.6; }
+@keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes dash { to { stroke-dashoffset: -36; } }
+.animate-up { animation: up .28s ease-out both; }
+.animate-fade { animation: fade .2s ease-out both; }
+.animate-dash { animation: dash 2.4s linear infinite; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media print {
+  body * { visibility: hidden; }
+  #invoice, #invoice * { visibility: visible; }
+  #invoice { position: absolute; inset: 0; border: 0; color: #000; background: #fff; }
+}
